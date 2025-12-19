@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Delivery UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2>Foodify</h2>
+  <input 
+    type="text" 
+    placeholder="Search food..." 
+    onkeyup="searchFood(this.value)"
+  >
+  <div class="cart">
+     <span id="cartCount">0</span> | ₹<span id="total">0</span>
+  </div>
+</header>
+
+<section class="categories">
+  <button onclick="filterCategory('all')">All</button>
+  <button onclick="filterCategory('Pizza')">Pizza</button>
+  <button onclick="filterCategory('Burger')">Burger</button>
+  <button onclick="filterCategory('Biryani')">Biryani</button>
+  <button onclick="filterCategory('Dessert')">Dessert</button>
+  <button onclick="filterCategory('Drink')">Mojito</button>
+</section>
+
+<section class="restaurants" id="foodList">
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
